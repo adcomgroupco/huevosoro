@@ -3,310 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Huevos Oro | Tablero de pauta y orgánico</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/css/adcom.css">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex, nofollow">
+<title>Pauta y orgánico Huevos Oro · Adcom</title>
+<link rel="icon" type="image/png" href="../assets/favicon-adcom.png">
+<link rel="apple-touch-icon" href="../assets/ds/logos/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/ds/fonts.css">
+<link rel="stylesheet" href="../assets/ds/tokens.css">
+<link rel="stylesheet" href="../assets/ds/bundle.css">
+<link rel="stylesheet" href="../assets/ds/adcom-dash.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
-<link rel="icon" type="image/png" href="data:image/png;base64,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">
 <style>
-
-:root{
-  --black:#050505;--white:#fcfcfa;--yellow:#ffd400;
-  --gray-50:var(--ground);--gray-100:var(--sunken);--gray-200:var(--rule);--gray-400:var(--fg-muted);--gray-600:var(--fg-secondary);
-  --sidebar:230px;--r-sm:8px;--r-md:12px;
-  --c-pos:#15803d;--c-mid:#b45309;--c-neg:#b91c1c
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Poppins',sans-serif;background:var(--gray-50);color:var(--black);min-height:100vh;overflow-x:hidden}
-.main{flex:1;display:flex;flex-direction:column;min-width:0}
-
-/* TOPBAR */
-.topbar{background:var(--white);border-bottom:1px solid var(--gray-200);padding:10px 20px;position:sticky;top:0;z-index:50;display:flex;flex-direction:column;gap:8px}
-.tb-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.topbar-title{font-size:12px;font-weight:700;margin-right:4px;white-space:nowrap}
-.f-sep{width:1px;height:18px;background:var(--gray-200)}
-.fg{display:flex;align-items:center;gap:5px}
-.fl{font-size:12px;color:var(--gray-600);font-weight:500;white-space:nowrap}
-select,input[type=date],input[type=search]{font-family:'Poppins',sans-serif;font-size:12px;padding:5px 8px;border:1px solid var(--gray-200);border-radius:var(--radius-sm);background:var(--white);color:var(--black);outline:none}
-select{cursor:pointer;max-width:220px}
-select:focus,input:focus{border-color:var(--accent-fg)}
-.qbtn{font-family:'Poppins',sans-serif;font-size:12px;font-weight:500;padding:4px 10px;border:1px solid var(--gray-200);background:var(--white);border-radius:999px;cursor:pointer;color:var(--gray-600)}
-.qbtn:hover{border-color:var(--black);color:var(--black)}
-.qbtn.on{background:var(--black);color:var(--white);border-color:var(--black)}
-.btn-reset{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;padding:5px 10px;background:var(--black);color:var(--white);border:none;border-radius:var(--radius-sm);cursor:pointer}
-.chk{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--gray-600);cursor:pointer;white-space:nowrap}
-.last-upd{margin-left:auto;font-size:12px;color:var(--gray-400)}
-
-/* CONTENT */
-.content{padding:18px 20px;min-width:0}
-.sec-title{font-size:13px;font-weight:700;margin:4px 0 10px;display:flex;align-items:center;gap:7px;scroll-margin-top:110px}
-.sec-title>span:first-child{display:inline-block;width:3px;height:13px;background:var(--yellow);flex-shrink:0}
-.sec-note{font-size:12px;color:var(--gray-400);font-weight:400;margin-left:6px}
-.card{background:var(--white);border-radius:var(--r-md);border:1px solid var(--gray-200)}
-
-/* KPIs */
-.kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:20px}
-.kpi-card{padding:14px}
-.kpi-label{font-size:12px;color:var(--gray-600);font-weight:600;margin-bottom:3px}
-.kpi-value{font-size:20px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
-.kpi-sub{font-size:12px;color:var(--gray-400);margin-top:3px}
-.kpi-bwrap{margin-top:8px}
-.kpi-brow{display:flex;justify-content:space-between;font-size:11px;color:var(--gray-600);margin-bottom:3px}
-.kpi-bar{height:4px;background:var(--gray-200);border-radius:999px;overflow:hidden}
-.kpi-bfill{height:100%;border-radius:999px}
-.bg-pos{background:var(--c-pos)} .bg-mid{background:var(--c-mid)} .bg-neg{background:var(--c-neg)}
-.t-pos{color:var(--c-pos);font-weight:600} .t-mid{color:var(--c-mid);font-weight:600} .t-neg{color:var(--c-neg);font-weight:600} .t-mute{color:var(--gray-400)}
-
-/* EMBUDO */
-.funnel{padding:16px 18px;margin-bottom:20px;display:grid;grid-template-columns:1fr;gap:9px}
-.f-row{display:grid;grid-template-columns:150px 1fr 190px 190px;align-items:center;gap:12px}
-.f-head{font-size:11px;color:var(--gray-400);font-weight:600}
-.f-cost{font-size:12px;font-variant-numeric:tabular-nums;display:flex;justify-content:flex-end;align-items:baseline;gap:8px;border-left:1px solid var(--gray-200);padding-left:12px}
-.f-cost b{font-size:14px}
-.f-lbl{font-size:12px;font-weight:600;color:var(--gray-600)}
-.f-track{height:22px;background:var(--gray-100);border-radius:6px;overflow:hidden}
-.f-fill{height:100%;background:var(--yellow);border-radius:6px;min-width:2px}
-.f-fill.dark{background:var(--black)}
-.f-val{font-size:12px;font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;gap:8px}
-.f-val b{font-size:14px}
-
-/* NIVEL / MEDIO */
-.two-col{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:20px}
-.nivel-card{padding:16px}
-.nivel-tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:12px}
-.tag-pre{background:#FFF8E1;color:#92400E} .tag-pos{background:#EDE9FE;color:#4C1D95}
-.nm-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 10px}
-.nm-label{font-size:11px;color:var(--gray-400);font-weight:500}
-.nm-value{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
-.chart-card{padding:14px;margin-bottom:20px}
-.chart-wrap{height:260px;position:relative}
-
-/* TABLAS */
-.tcard{margin-bottom:20px;overflow:hidden}
-.tbar{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--gray-100);flex-wrap:wrap}
-.tbar .sp{flex:1}
-.tbtn{font-family:'Poppins',sans-serif;font-size:12px;padding:4px 10px;border:1px solid var(--gray-200);background:var(--white);border-radius:var(--radius-sm);cursor:pointer}
-.tscroll{overflow-x:auto}
-.tscroll table{width:100%;min-width:0;border-collapse:collapse;font-size:12px}
-.tscroll thead tr{background:var(--gray-50);border-bottom:2px solid var(--gray-200)}
-.tscroll thead th{font-weight:700;padding:9px 10px;text-align:left;white-space:nowrap;color:var(--fg-muted);border-bottom:0;position:sticky;top:0;background:var(--gray-50)}
-.tscroll thead th.r{text-align:right}
-.tscroll thead th.sortable{cursor:pointer;user-select:none}
-.tscroll thead th.sortable:hover,.tscroll thead th.sort-act{color:var(--black)}
-.tscroll thead th.grp{border-left:1px solid var(--gray-200)}
-.tscroll tbody tr{border-bottom:1px solid var(--gray-100)}
-.tscroll tbody td{padding:7px 10px;color:var(--gray-600);white-space:nowrap;text-align:left;vertical-align:middle;border-top:0}
-.tscroll tbody td.r{text-align:right;font-variant-numeric:tabular-nums}
-.tscroll tbody td.grp{border-left:1px solid var(--gray-100)}
-.tscroll tbody tr:hover td{background:var(--gray-50)}
-.tscroll .tr-total td{font-weight:700;color:var(--black);background:var(--gray-50) !important;border-top:2px solid var(--gray-200) !important}
-.lv1 td{font-weight:600;color:var(--black)}
-.lv1{cursor:pointer}
-.lv2{cursor:pointer;background:#fafafa}
-.lv2 td:first-child{padding-left:30px}
-.lv3 td:first-child{padding-left:56px;color:var(--gray-600)}
-.lv2 td:first-child,.lv2 td{font-weight:500}
-.hidden{display:none}
-.tog{display:inline-block;transition:transform .18s;margin-right:6px;color:var(--accent-fg);font-size:11px;width:9px}
-.tog.open{transform:rotate(90deg)}
-.nv{display:inline-block;font-size:10px;font-weight:700;padding:0 5px;border-radius:999px;margin-left:6px;vertical-align:1px}
-.nv-pre{background:#FFF8E1;color:#92400E} .nv-pos{background:#EDE9FE;color:#4C1D95} .nv-gen{background:var(--gray-100);color:var(--gray-600)}
-.foot-note{font-size:11px;color:var(--gray-400);padding:8px 12px;border-top:1px solid var(--gray-100);line-height:1.5}
-@media(max-width:1700px){.tscroll thead th,.tscroll tbody td{font-size:11px;padding:6px 8px}}
-@media(max-width:1450px){.tscroll thead th,.tscroll tbody td{font-size:10px;padding:5px 6px}.lv2 td:first-child{padding-left:22px}.lv3 td:first-child{padding-left:40px}}
-
-/* LOADING */
-#loading{position:fixed;inset:0;background:rgba(10,10,10,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:999;gap:12px}
-.ld-logo img{height:36px}
-.spinner{width:28px;height:28px;border:3px solid #222;border-top-color:var(--accent-fg);border-radius:50%;animation:spin .7s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-#ld-msg{color:var(--fg-muted);font-size:12px}
-
-@media(max-width:1300px){.kpi-grid{grid-template-columns:repeat(3,1fr)}.nm-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px){.kpi-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.f-row{grid-template-columns:90px 1fr 120px 130px}.f-cost span{display:none}.content{padding:14px 16px}}
-.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
-.tag-pau{background:#FFF3B0;color:#7A5B00} .tag-org{background:#E0F2FE;color:#075985} .tag-otr{background:var(--gray-100);color:var(--gray-600)}
-@media(max-width:1300px){.three-col{grid-template-columns:1fr}}
-.nm-sub{margin-top:12px;padding-top:12px;border-top:1px solid var(--gray-200)}
-/* tarjetas por nivel: una fila por etapa; columnas alineadas (volumen · costo · tasa · meta · cumplimiento · extra) */
-.nv-chip{display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
-.nv-chip .car{font-size:10px;color:var(--gray-400);transition:transform .15s}
-.nv-chip.open .car{transform:rotate(90deg)}
-tr.nv-det td{background:var(--gray-50);padding:10px 14px}
-.nv-det-grid{display:grid;grid-template-columns:1fr;gap:6px}
-.nv-det-grp{display:flex;gap:16px;align-items:baseline}
-.nv-det-grp b{font-size:11px;color:var(--gray-600);min-width:90px}
-.nv-det-grp span{font-size:12px;color:var(--gray-400)} .nv-det-grp span i{font-style:normal;font-weight:700;color:var(--fg)}
-
-/* HUEVOS ORO: previews con la estructura del tablero de Altavista */
-.ad-ev{padding:14px 16px 16px;margin-bottom:12px}
-.ad-ev-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
-.ev-name{font-size:14px;font-weight:700}
-.ad-sub{margin-top:14px}.ad-sub:first-of-type{margin-top:0}
-.ad-sub-head{font-size:13px;font-weight:600;margin-bottom:10px;padding-top:12px;border-top:1px solid var(--gray-100)}
-.ad-sub:first-of-type .ad-sub-head{border-top:0;padding-top:0}
-.ad-strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity;scroll-behavior:smooth;align-items:flex-start}
+/* Solo lo propio de este tablero; el resto viene de assets/ds */
+.h-note{font-family:var(--font-body);font-size:14px;font-weight:400;letter-spacing:0;color:var(--txt-suave);margin-left:12px;white-space:normal}
+.stat-s .t-pos::before,.stat-s .t-neg::before{content:none}
+.stat-s .t-pos,.stat-s .t-neg{padding:0 8px;margin-right:2px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;flex:none}
+.vacio{padding:28px;text-align:center;color:var(--txt-suave)}
+.err{background:var(--est-mal-bg);border:1px solid var(--est-mal);color:var(--est-mal);padding:12px 16px;border-radius:var(--radius-card);margin:var(--space-6) 0 0}
+.tscroll tbody td.nm{white-space:normal;min-width:240px;max-width:430px}
+.thumb{width:30px;height:30px;border-radius:4px;object-fit:cover;vertical-align:middle;margin-right:8px;background:var(--crema)}
+.pz-th{width:56px;height:56px;border-radius:4px;object-fit:cover;background:var(--crema);vertical-align:middle;margin-right:10px;flex:none}
+.pz-cell{display:flex;align-items:center;min-width:240px;max-width:420px;white-space:normal}
+.pz-txt{font-size:13px;color:var(--sumi);line-height:1.35}
+.chart-wrap.sm{height:220px}
+.seg-one + .seg-one{margin-top:var(--space-6)}
+.seg-one .chart-cap{margin-bottom:8px}
+.sec-tools{margin-top:0}
+.sec-tools .f-sep{align-self:center}
+/* etiquetas tipo Notion */
+.tag{display:inline-block;font-size:12px;font-weight:500;line-height:1.5;padding:1px 8px;border-radius:4px;background:var(--tg-gris-bg);color:var(--tg-gris);white-space:nowrap}
+.tag-act{background:var(--tg-verde-bg);color:var(--tg-verde)}
+.tag-pau{background:var(--tg-gris-bg);color:var(--tg-gris)}
+.tag-org{background:var(--tg-azul-bg);color:var(--tg-azul)}
+/* previews: un carrusel por canal, tamaño nativo de Meta (320 x 610) */
+.ad-ev{padding:20px 22px 22px;margin-bottom:var(--space-4)}
+.ad-ev-head{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;margin-bottom:var(--space-4)}
+.ev-name{display:flex;align-items:center;font-family:var(--font-display);font-weight:500;font-size:20px;letter-spacing:-.02em}
+.ad-ev-head .kpi-sub{margin-top:0}
+.car-nav{margin-left:auto;display:flex;gap:8px;align-items:center}
+.car-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--piedra-borde);background:transparent;cursor:pointer;font:inherit;font-size:18px;line-height:1;color:var(--sumi)}
+.car-btn:hover{border-color:var(--sumi)}
+.ad-strip{display:flex;gap:var(--space-4);overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity;scroll-behavior:smooth;align-items:flex-start}
 .ad-strip .ad-card{flex:0 0 336px;scroll-snap-align:start}
-.ad-strip::-webkit-scrollbar{height:8px}.ad-strip::-webkit-scrollbar-thumb{background:var(--gray-200);border-radius:999px}
-.car-nav{margin-left:auto;display:flex;gap:6px;align-items:center}
-.car-btn{width:30px;height:30px;border-radius:50%;border:1px solid var(--gray-200);background:var(--white);cursor:pointer;font-size:15px;line-height:1;color:var(--black)}
-.car-btn:hover{background:var(--black);color:var(--white);border-color:var(--black)}
-.ad-card{min-width:0;border:1px solid var(--gray-200);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:var(--white)}
-.ad-prev{height:610px;background:var(--gray-50);overflow:hidden;display:flex;justify-content:center}
+.ad-strip::-webkit-scrollbar{height:8px}.ad-strip::-webkit-scrollbar-thumb{background:var(--piedra-borde);border-radius:999px}
+.ad-card{min-width:0;border:1px solid var(--piedra);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;background:var(--papel)}
+.ad-prev{height:610px;background:var(--washi);overflow:hidden;display:flex;justify-content:center}
 .ad-prev iframe{border:0;width:320px;height:100%}
 .ad-prev video{width:100%;height:100%;object-fit:contain;background:#000}
 .ad-prev img{width:100%;height:100%;object-fit:contain}
-.ad-prev.gg{height:auto;min-height:320px;align-items:center;background:var(--gray-100)}
+.ad-prev.gg{height:auto;min-height:320px;align-items:center;background:var(--crema)}
 .ad-prev.gg iframe{width:100%;height:auto;aspect-ratio:16/9}
-.ad-prev .nop{align-self:center;font-size:12px;padding:20px;text-align:center;color:var(--gray-400)}
-.ad-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--gray-100)}
-.ad-name{font-size:12px;font-weight:600;line-height:1.35;word-break:break-word;display:flex;justify-content:space-between;gap:8px}
-.ad-name a{font-weight:500;font-size:11px;white-space:nowrap;color:var(--black);border-bottom:2px solid var(--yellow);text-decoration:none;align-self:flex-start}
-.ad-txt{font-size:12px;color:var(--gray-600);line-height:1.4}
+.ad-prev .nop{align-self:center;font-size:13px;padding:20px;text-align:center;color:var(--txt-suave)}
+.ad-prev .nop a{color:var(--sumi)}
+.ad-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--piedra)}
+.ad-name{font-size:14px;font-weight:500;line-height:1.35;word-break:break-word;display:flex;justify-content:space-between;gap:10px;color:var(--sumi)}
+.ad-name a{font-weight:500;font-size:13px;white-space:nowrap;color:var(--sumi);text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.ad-camp{font-size:12px;color:var(--txt-suave);margin-top:-4px}
+.ad-txt{font-size:13px;color:var(--tinta-secundaria);line-height:1.45}
+.ad-info{font-size:12px;color:var(--txt-suave)}
 .ad-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 6px}
-.ad-nums .nm-value{font-size:14px}
-.ad-share{height:4px;background:var(--gray-100);border-radius:999px}
-.ad-share div{height:100%;background:var(--yellow);border-radius:999px}
-.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 8px;border-radius:999px}
-.tag-act{background:#DCFCE7;color:#166534}.tag-pau{background:var(--gray-100);color:var(--gray-600)}
-.tag-org{background:#FFF3B0;color:#7A5B00}
+.ad-nums .nm-value{font-size:16px}
+.ad-share{height:4px;background:var(--piedra);border-radius:2px}
+.ad-share div{height:100%;background:var(--sumi);border-radius:2px}
 /* TikTok: el reproductor se carga al hacer clic (32 a la vez disparan el bloqueo de TikTok) */
 .fac{position:relative;width:100%;height:100%;cursor:pointer;background:#111;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .fac img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#111}
-.fac-play{position:relative;z-index:1;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.92);color:#000;font-size:24px;display:flex;align-items:center;justify-content:center;padding-left:4px;box-shadow:0 2px 10px rgba(0,0,0,.35)}
-.fac-lbl{position:absolute;left:0;right:0;bottom:14px;z-index:1;text-align:center;color:#fff;font-size:12px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.7)}
-.pz-th{width:56px;height:56px;border-radius:6px;object-fit:cover;background:var(--gray-100);vertical-align:middle;margin-right:10px;flex:none}
-.pz-cell{display:flex;align-items:center;gap:0;min-width:240px;max-width:420px;white-space:normal}
-.pz-txt{font-size:12px;color:var(--black);line-height:1.35}
-@media(max-width:700px){.ad-prev{height:540px}.ad-prev iframe{width:100%}.ad-strip .ad-card{flex-basis:86vw}}
-.more{display:block;margin:2px auto 20px}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
-.tscroll tbody td.nm{white-space:normal;min-width:240px;max-width:430px}
-.thumb{width:30px;height:30px;border-radius:6px;object-fit:cover;vertical-align:middle;margin-right:8px;background:var(--gray-100)}
-.sub-h{font-size:12px;font-weight:700;color:var(--gray-600);margin:2px 0 8px;text-transform:uppercase;letter-spacing:.4px}
-.app-sidebar-nav-title.t2{margin-top:14px}
-.err{background:#FFF3F0;border:1px solid #F3C9C0;color:#7A2A1F;padding:12px 16px;border-radius:10px;margin:0 0 14px}
-@media(max-width:900px){.app-sidebar{display:none}}
-
+.fac-play{position:relative;z-index:1;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--sumi);font-size:24px;display:flex;align-items:center;justify-content:center;padding-left:4px;border:1px solid var(--piedra-borde)}
+.fac-lbl{position:absolute;left:0;right:0;bottom:14px;z-index:1;text-align:center;color:#fff;font-size:13px;font-weight:500;text-shadow:0 0 6px #000}
+.more{display:block;margin:var(--space-4) auto 0}
+@media(max-width:700px){.ad-prev{height:540px}.ad-prev iframe{width:100%}.ad-strip .ad-card{flex-basis:86vw}.ad-ev{padding:16px 14px 18px}.h-note{display:block;margin:6px 0 0}}
 </style>
 <link rel="stylesheet" href="../assets/ui-fechas/ui-fechas.css?v=1">
 </head>
-<body class="con-shell">
-<div id="loading">
-  <div class="spinner"></div>
-  <div id="ld-msg">Cargando datos...</div>
+<body class="dash ad-root">
+<div id="loading"><div class="ld-logo"><img src="../assets/ds/logos/adcom-mark.png" alt="Adcom"></div><div class="spinner" aria-hidden="true"></div><div id="ld-msg" role="status">Cargando datos…</div></div>
+<div class="shell">
+<aside class="rail" id="rail" aria-label="Navegación del tablero">
+  <a class="rail-brand" href="../index.html" aria-label="Adcom, inicio"><img src="../assets/ds/logos/adcom-mark.png" alt="Adcom"></a>
+  <div class="rail-client"><small>Cliente</small><strong>Huevos Oro, pauta y orgánico</strong></div>
+  <nav class="rail-nav" aria-label="Pauta"><small>Pauta</small>
+    <a href="#sec-kpi">Resumen</a><a href="#sec-evo">Rendimiento por fecha</a><a href="#sec-canal">Por canal</a><a href="#sec-mes">Mes a mes</a><a href="#sec-arbol">Campaña y anuncio</a><a href="#sec-prev">Anuncios con preview</a><a href="#sec-gdd">Generación de demanda</a></nav>
+  <nav class="rail-nav" aria-label="Orgánico"><small>Orgánico</small>
+    <a href="#sec-org">Resumen orgánico</a><a href="#sec-seg">Seguidores e interacciones</a><a href="#sec-tipo">Por tipo</a><a href="#sec-top">Publicaciones</a><a href="#sec-posts">Listado</a></nav>
+  <div class="rail-foot">Datos al: <span id="last-upd-side">—</span></div>
+</aside>
+<div class="col">
+<header class="topbar"><div class="in">
+  <div class="tb-row"><button class="tbtn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="rail">Menú</button><button class="tbtn menu-btn" id="filtros-btn" type="button" aria-expanded="false" aria-controls="filtros-wrap">Filtros</button>
+    <div id="quick" class="fg"></div><span class="f-sep"></span>
+    <div class="fg fecha"><label class="fl" for="f-desde">Desde</label><input type="date" id="f-desde"></div>
+    <div class="fg fecha"><label class="fl" for="f-hasta">Hasta</label><input type="date" id="f-hasta"></div>
+    <span class="last-upd" id="last-upd"></span></div>
+  <div class="tb-row filtros" id="filtros-wrap">
+    <div class="fg"><label class="fl" for="f-canal">Canal de pauta</label><select id="f-canal"><option value="Todos">Todos</option><option>Meta</option><option>TikTok</option><option>Google</option></select></div>
+    <div class="fg"><label class="fl" for="f-red">Red orgánica</label><select id="f-red"><option value="Todas">Todas</option><option>Facebook</option><option>TikTok</option></select></div>
+    <button class="btn-reset" id="btn-reset" type="button">Reset</button></div>
+</div></header>
+<main class="in">
+<div id="msg"></div>
+
+<section class="sec" id="sec-kpi" style="padding-top:var(--space-8)">
+  <header class="sec-h"><h2>Resumen de pauta<span class="h-note" id="rango-note"></span></h2></header>
+  <div class="stats-row" id="kpi-grid"></div>
+</section>
+
+<section class="sec sec-line" id="sec-evo">
+  <header class="sec-h"><h2>Rendimiento por fecha<span class="h-note" id="evo-note"></span></h2><div class="sec-tools" id="evo-ctl"></div></header>
+  <div class="card chart-card"><div class="chart-wrap"><canvas id="chart-evo" data-label="Rendimiento por fecha y canal, barras apiladas"></canvas></div></div>
+</section>
+
+<section class="sec sec-line" id="sec-canal">
+  <header class="sec-h"><h2>Por canal</h2></header>
+  <div class="card tcard"><div class="tscroll"><table><thead id="canal-head"></thead><tbody id="canal-body"></tbody></table></div></div>
+</section>
+
+<section class="sec sec-line" id="sec-mes">
+  <header class="sec-h"><h2>Mes a mes<span class="h-note">año a la fecha</span></h2></header>
+  <div class="card tcard"><div class="tscroll"><table><thead id="mes-head"></thead><tbody id="mes-body"></tbody></table></div></div>
+</section>
+
+<section class="sec sec-line" id="sec-arbol">
+  <header class="sec-h"><h2>Canal · campaña · anuncio<span class="h-note">en el rango elegido</span></h2></header>
+  <div class="card tcard">
+    <div class="tbar">
+      <button class="tbtn" id="exp-all" type="button">Expandir todo</button>
+      <button class="tbtn" id="col-all" type="button">Contraer</button>
+      <span class="sp"></span>
+      <input type="search" id="q" placeholder="Buscar campaña o anuncio" aria-label="Buscar campaña o anuncio" style="width:240px">
+    </div>
+    <div class="tscroll"><table><thead id="arbol-head"></thead><tbody id="arbol-body"></tbody></table></div>
+  </div>
+</section>
+
+<section class="sec sec-line" id="sec-prev">
+  <header class="sec-h"><h2>Anuncios con preview<span class="h-note">ordenados por inversión en el rango</span></h2><div class="sec-tools" id="prev-ctl"></div></header>
+  <div id="ad-grid"></div>
+</section>
+
+<section class="sec sec-line" id="sec-gdd">
+  <header class="sec-h"><h2>Google · Generación de demanda por pieza<span class="h-note" id="gdd-note"></span></h2><div class="sec-tools" id="gdd-ctl"></div></header>
+  <div class="card tcard"><div class="tscroll"><table><thead id="gdd-head"></thead><tbody id="gdd-body"></tbody></table></div>
+    <details class="notas"><summary>Cómo se calcula</summary><div class="foot-note">Google reparte la inversión de cada anuncio entre sus piezas, por eso las cifras de un tipo (imágenes, videos, titulares…) no se suman con las de otro. El logo y el nombre del negocio no se listan.</div></details></div>
+</section>
+
+<section class="sec sec-line" id="sec-org">
+  <header class="sec-h"><h2>Resumen orgánico<span class="h-note" id="rango-note2"></span></h2></header>
+  <div class="stats-row" id="kpi-org"></div>
+</section>
+
+<section class="sec sec-line" id="sec-seg">
+  <header class="sec-h"><h2>Seguidores e interacciones</h2></header>
+  <div class="charts-2">
+    <div class="card chart-card"><div class="chart-cap"><b>Seguidores por día</b></div><div id="seg-box"></div></div>
+    <div class="card chart-card"><div class="chart-cap"><b>Interacciones por semana</b></div><div class="chart-wrap"><canvas id="chart-int" data-label="Interacciones por semana y tipo de publicación, barras apiladas"></canvas></div></div>
+  </div>
+</section>
+
+<section class="sec sec-line" id="sec-tipo">
+  <header class="sec-h"><h2>Por tipo de publicación</h2></header>
+  <div class="card tcard"><div class="tscroll"><table><thead id="tipo-head"></thead><tbody id="tipo-body"></tbody></table></div></div>
+</section>
+
+<section class="sec sec-line" id="sec-top">
+  <header class="sec-h"><h2>Publicaciones con más interacciones<span class="h-note">en el rango elegido</span></h2></header>
+  <div class="card ad-ev"><div class="ad-ev-head"><div class="ev-name">Publicaciones</div><span class="kpi-sub" id="org-count"></span><span class="car-nav"><button class="car-btn" type="button" data-car="strip-org" data-dir="-1" aria-label="Anterior">‹</button><button class="car-btn" type="button" data-car="strip-org" data-dir="1" aria-label="Siguiente">›</button></span></div><div class="ad-strip" id="strip-org"></div></div>
+</section>
+
+<section class="sec sec-line" id="sec-posts">
+  <header class="sec-h"><h2>Listado de publicaciones</h2></header>
+  <div class="card tcard"><div class="tscroll"><table><thead id="posts-head"></thead><tbody id="posts-body"></tbody></table></div>
+    <div class="tbar" style="border-top:1px solid var(--piedra);border-bottom:0"><button class="tbtn" id="more-posts" type="button">Ver más</button></div></div>
+</section>
+
+<footer class="ad-foot" style="margin-top:var(--space-16);padding:24px 0;border-top:1px solid var(--piedra);font-size:13px;color:var(--txt-suave)">Adcom · Brand Group</footer>
+</main>
+</div>
 </div>
 
-<nav class="app-sidebar">
-  <div class="app-sidebar-top">
-    <a class="app-sidebar-brand" href="../index.html"><i></i>Adcom</a>
-    <div class="app-sidebar-client">
-      <span class="app-sidebar-client-label">Cliente</span>
-      <strong class="app-sidebar-client-name">Huevos Oro, pauta y orgánico</strong>
-    </div>
-  </div>
-  <div class="app-sidebar-nav">
-    <span class="app-sidebar-nav-title">Pauta</span>
-    <a href="#sec-kpi" class="active"><b></b>Resumen</a>
-    <a href="#sec-evo"><b></b>Rendimiento por fecha</a>
-    <a href="#sec-canal"><b></b>Por canal</a>
-    <a href="#sec-mes"><b></b>Mes a mes</a>
-    <a href="#sec-arbol"><b></b>Campaña y anuncio</a>
-    <a href="#sec-prev"><b></b>Anuncios con preview</a>
-    <a href="#sec-gdd"><b></b>Generación de demanda</a>
-    <span class="app-sidebar-nav-title t2">Orgánico</span>
-    <a href="#sec-org"><b></b>Resumen orgánico</a>
-    <a href="#sec-seg"><b></b>Seguidores e interacciones</a>
-    <a href="#sec-tipo"><b></b>Por tipo</a>
-    <a href="#sec-top"><b></b>Publicaciones</a>
-    <a href="#sec-posts"><b></b>Listado</a>
-  </div>
-  <div class="app-sidebar-foot">Datos al: <span id="last-upd-side">—</span></div>
-</nav>
-
-<div class="main">
-  <div class="topbar">
-    <div class="tb-row">
-      <span class="topbar-title">Tablero Huevos Oro</span>
-      <div class="f-sep"></div>
-      <div class="fg"><span class="fl">Desde</span><input type="date" id="f-desde"></div>
-      <div class="fg"><span class="fl">Hasta</span><input type="date" id="f-hasta"></div>
-      <div class="f-sep"></div>
-      <div id="quick" class="fg"></div>
-      <span class="last-upd" id="last-upd"></span>
-    </div>
-    <div class="tb-row">
-      <div class="fg"><span class="fl">Canal de pauta</span><select id="f-canal"><option value="Todos">Todos</option><option>Meta</option><option>TikTok</option><option>Google</option></select></div>
-      <div class="fg"><span class="fl">Red orgánica</span><select id="f-red"><option value="Todas">Todas</option><option>Facebook</option><option>TikTok</option></select></div>
-      <button class="btn-reset" id="btn-reset">↺ Reset</button>
-    </div>
-  </div>
-
-  <div class="content">
-    <div id="msg"></div>
-
-    <div class="sec-title" id="sec-kpi"><span></span>Resumen de pauta<span class="sec-note" id="rango-note"></span></div>
-    <div class="kpi-grid" id="kpi-grid"></div>
-
-    <div class="sec-title" id="sec-evo"><span></span>Rendimiento por fecha<span class="sec-note" id="evo-note"></span>
-      <span style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap" id="evo-ctl"></span></div>
-    <div class="card chart-card"><div class="chart-wrap"><canvas id="chart-evo"></canvas></div></div>
-
-    <div class="sec-title" id="sec-canal"><span></span>Por canal</div>
-    <div class="card tcard"><div class="tscroll"><table><thead id="canal-head"></thead><tbody id="canal-body"></tbody></table></div></div>
-
-    <div class="sec-title" id="sec-mes"><span></span>Mes a mes<span class="sec-note">año a la fecha</span></div>
-    <div class="card tcard"><div class="tscroll"><table><thead id="mes-head"></thead><tbody id="mes-body"></tbody></table></div></div>
-
-    <div class="sec-title" id="sec-arbol"><span></span>Canal · campaña · anuncio<span class="sec-note">en el rango elegido</span></div>
-    <div class="card tcard">
-      <div class="tbar">
-        <button class="tbtn" id="exp-all">Expandir todo</button>
-        <button class="tbtn" id="col-all">Contraer</button>
-        <span class="sp"></span>
-        <input type="search" id="q" placeholder="Buscar campaña o anuncio" style="width:240px">
-      </div>
-      <div class="tscroll"><table><thead id="arbol-head"></thead><tbody id="arbol-body"></tbody></table></div>
-    </div>
-
-    <div class="sec-title" id="sec-prev"><span></span>Anuncios con preview<span class="sec-note">ordenados por inversión en el rango</span>
-      <span style="margin-left:auto;display:flex;gap:6px" id="prev-ctl"></span></div>
-    <div id="ad-grid"></div>
-
-    <div class="sec-title" id="sec-gdd"><span></span>Google · Generación de demanda por pieza<span class="sec-note" id="gdd-note"></span>
-      <span style="margin-left:auto;display:flex;gap:6px;flex-wrap:wrap" id="gdd-ctl"></span></div>
-    <div class="card tcard"><div class="tscroll"><table><thead id="gdd-head"></thead><tbody id="gdd-body"></tbody></table></div>
-      <div class="foot-note">Google reparte la inversión de cada anuncio entre sus piezas, por eso las cifras de un tipo (imágenes, videos, titulares…) no se suman con las de otro. El logo y el nombre del negocio no se listan.</div></div>
-
-    <div class="sec-title" id="sec-org"><span></span>Resumen orgánico<span class="sec-note" id="rango-note2"></span></div>
-    <div class="kpi-grid" id="kpi-org"></div>
-
-    <div class="sec-title" id="sec-seg"><span></span>Seguidores e interacciones</div>
-    <div class="two-col">
-      <div class="card chart-card"><div class="sub-h">Seguidores por día</div><div class="chart-wrap"><canvas id="chart-seg"></canvas></div></div>
-      <div class="card chart-card"><div class="sub-h">Interacciones por semana</div><div class="chart-wrap"><canvas id="chart-int"></canvas></div></div>
-    </div>
-
-    <div class="sec-title" id="sec-tipo"><span></span>Por tipo de publicación</div>
-    <div class="card tcard"><div class="tscroll"><table><thead id="tipo-head"></thead><tbody id="tipo-body"></tbody></table></div></div>
-
-    <div class="sec-title" id="sec-top"><span></span>Publicaciones con más interacciones<span class="sec-note">en el rango elegido</span></div>
-    <div class="card ad-ev"><div class="ad-ev-head"><div class="ev-name">Publicaciones</div><span class="kpi-sub" id="org-count"></span><span class="car-nav"><button class="car-btn" data-car="strip-org" data-dir="-1" aria-label="Anterior">‹</button><button class="car-btn" data-car="strip-org" data-dir="1" aria-label="Siguiente">›</button></span></div><div class="ad-strip" id="strip-org"></div></div>
-
-    <div class="sec-title" id="sec-posts"><span></span>Listado de publicaciones</div>
-    <div class="card tcard"><div class="tscroll"><table><thead id="posts-head"></thead><tbody id="posts-body"></tbody></table></div>
-      <div class="tbar" style="border-top:1px solid var(--gray-100);border-bottom:0"><button class="tbtn" id="more-posts">Ver más</button></div></div>
-  </div>
-</div>
-
+<script src="../assets/ds/adcom-dash.js"></script>
 <script>
 const SHEET_ID = '1TwKBmr3DpuvUZGC91UwDleQ9gW0SkrGsfFbdqdzAM-0';
 const DEV = new URLSearchParams(location.search).get('csv'); // solo para pruebas locales
 const GV = n => DEV ? `${DEV}/${n}.csv` : `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=${encodeURIComponent(n)}`;
 const CANALES = ['Meta','TikTok','Google'];
-const COL = {Meta:'#050505',TikTok:'#FFD400',Google:'#9A9A94',Facebook:'#050505','Facebook Reel':'#6E6E68',TikTok_o:'#FFD400'};
+const A = window.ADC;
+const COL = {Meta:A.c.meta,TikTok:A.c.tiktok,Google:A.c.google,Facebook:A.c.meta,'Facebook Reel':A.c.prog,TikTok_o:A.c.tiktok};
+const BORDE = {Google:A.c.googleB};
 const TIPOS = {Facebook:'Facebook · publicación','Facebook Reel':'Facebook · reel',TikTok:'TikTok · video'};
 const N = v => { const x = parseFloat(String(v).replace(',','.')); return isFinite(x) ? x : 0; };
 const fmt = (v,d=0) => new Intl.NumberFormat('es-CO',{maximumFractionDigits:d,minimumFractionDigits:d}).format(v);
@@ -315,7 +198,6 @@ const pct = v => fmt(v*100,1) + '%';
 const dash = '–';
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const $ = id => document.getElementById(id);
-Chart.defaults.font.family = 'Poppins'; Chart.defaults.font.size = 11;
 
 /* fechas */
 const addD = (s,n) => { const d = new Date(s+'T12:00:00Z'); d.setUTCDate(d.getUTCDate()+n); return d.toISOString().slice(0,10); };
@@ -389,9 +271,6 @@ function iniciar(){
   document.addEventListener('click', e => { const b = e.target.closest('[data-car]'); if(!b) return; const st = $(b.dataset.car); st.scrollBy({left:+b.dataset.dir*(st.clientWidth*0.85),behavior:'smooth'}); });
   $('more-posts').onclick = () => { S.postsN += 30; pintarListado(); };
   [S.from,S.to] = [pr[2][1],pr[2][2]];
-  const secs = [...document.querySelectorAll('.sec-title[id]')], links = [...document.querySelectorAll('.app-sidebar-nav a')];
-  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id)); }),{rootMargin:'-120px 0px -70% 0px'});
-  secs.forEach(s => io.observe(s));
   sync();
 }
 function sync(){
@@ -428,7 +307,7 @@ function delta(cur,prev,costo,neutro){
   const cls = neutro ? 't-mute' : (costo ? (up?'t-neg':'t-pos') : (up?'t-pos':'t-neg'));
   return `<span class="${cls}">${up?'▲':'▼'} ${fmt(Math.abs(c)*100,0)}%</span> vs periodo anterior`;
 }
-const kpi = (l,v,sub) => `<div class="card kpi-card"><div class="kpi-label">${l}</div><div class="kpi-value">${v}</div><div class="kpi-sub">${sub||'&nbsp;'}</div></div>`;
+const kpi = (l,v,sub) => `<div class="stat"><span class="stat-l">${l}</span><span class="stat-n">${v}</span><span class="stat-s">${sub||'&nbsp;'}</span></div>`;
 const kill = k => { if(charts[k]){ charts[k].destroy(); delete charts[k]; } };
 const grp = (rows,kf) => { const m = new Map(); rows.forEach(r=>{ const k = kf(r); if(!m.has(k)) m.set(k,[]); m.get(k).push(r); }); return m; };
 const ord = m => [...m.entries()].sort((a,b)=>suma(b[1]).inv-suma(a[1]).inv);
@@ -456,7 +335,7 @@ function evolucion(rows){
   const keys = [...new Set(rows.map(key))].sort(), canales = S.canal==='Todos' ? CANALES : [S.canal], esMon = S.met==='inv';
   $('evo-note').textContent = {inv:'inversión',imp:'impresiones',clic:'clics',rep:'reproducciones',int:'interacciones'}[S.met] + ' por ' + {dia:'día',sem:'semana',mes:'mes'}[S.gran];
   kill('evo');
-  charts.evo = new Chart($('chart-evo'),{type:'bar',data:{labels:keys.map(lbl),datasets:canales.map(c=>({label:c,backgroundColor:COL[c],borderRadius:2,
+  charts.evo = new Chart($('chart-evo'),{type:'bar',data:{labels:keys.map(lbl),datasets:canales.map(c=>({label:c,backgroundColor:COL[c],borderColor:BORDE[c]||COL[c],borderWidth:BORDE[c]?1:0,borderRadius:2,
     data:keys.map(k=>rows.filter(r=>r.canal===c && key(r)===k).reduce((s,r)=>s+r[S.met],0))}))},options:{
     responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},layout:{padding:{left:6}},
     plugins:{legend:{position:'bottom',labels:{boxWidth:10}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${esMon?cop(c.raw):fmt(c.raw)}`,
@@ -540,8 +419,8 @@ function tarjetaAd(x,subInv,activo){
     : [['Inversión',cop(s.inv)],[s.rep?'Reproducciones':'Clics',fmt(s.rep||s.clic)],['Interacciones',cnt(s.int)]];
   return `<div class="ad-card"><div class="ad-prev${gg?' gg':''}">${mediaAnuncio(r0.canal,pv)}</div>
     <div class="ad-body"><div class="ad-name"><span>${esc(r0.ad)}</span>${lnk?`<a href="${esc(lnk)}" target="_blank" rel="noopener">Abrir ↗</a>`:''}</div>
-    <div class="t-mute" style="font-size:11px;margin-top:-4px">${esc(r0.camp)}</div>
-    <div><span class="tag ${activo?'tag-act':'tag-pau'}">${activo?'Activo':'Ya no corre'}</span> <span class="t-mute" style="font-size:11px">${subInv?pct(s.inv/subInv)+' de la inversión de la campaña':'sin inversión en el rango'}</span></div>
+    <div class="ad-camp">${esc(r0.camp)}</div>
+    <div><span class="tag ${activo?'tag-act':'tag-pau'}">${activo?'Activo':'Ya no corre'}</span> <span class="ad-info">${subInv?pct(s.inv/subInv)+' de la inversión de la campaña':'sin inversión en el rango'}</span></div>
     <div class="ad-share"><div style="width:${subInv?s.inv/subInv*100:0}%"></div></div>
     <div class="ad-nums">${nums.map(n=>`<div><div class="nm-label">${n[0]}</div><div class="nm-value">${n[1]}</div></div>`).join('')}</div></div></div>`;
 }
@@ -560,7 +439,7 @@ function pintarPrev(){
       <span class="kpi-sub">${xs.length} ${xs.length===1?'anuncio':'anuncios'}${S.activos?'':` · ${act} en pauta ahora`} · ${cop(xs.reduce((t,x)=>t+x.s.inv,0))} en el rango</span>
       <span class="car-nav"><button class="car-btn" data-car="strip-${c}" data-dir="-1" aria-label="Anterior">‹</button><button class="car-btn" data-car="strip-${c}" data-dir="1" aria-label="Siguiente">›</button></span></div>
       <div class="ad-strip" id="strip-${c}">${xs.map(x=>tarjetaAd(x,invCamp[x.rr[0].camp],recientes.has(x.k))).join('')}</div></div>`;
-  }).join('') : '<div class="card kpi-card t-mute">No hay anuncios con inversión en este rango.</div>';
+  }).join('') : '<div class="card vacio">No hay anuncios con inversión en este rango.</div>';
 }
 
 /* Google · Generación de demanda por pieza */
@@ -601,11 +480,13 @@ function pintarOrg(){
   $('kpi-org').innerHTML = K.join('');
 
   const dias = [...new Set(SEG.filter(x=>x.d>=S.from&&x.d<=S.to).map(x=>x.d))].sort(), reds = S.red==='Todas' ? ['Facebook','TikTok'] : [S.red];
-  kill('seg');
-  charts.seg = new Chart($('chart-seg'),{type:'line',data:{labels:dias.map(fCorta),datasets:reds.map((r,i)=>({label:r,borderColor:COL[r==='TikTok'?'TikTok_o':r]==='#FFD400'?'#D9B000':'#050505',backgroundColor:'transparent',borderWidth:2,pointRadius:0,tension:.25,yAxisID:'y'+i,
-    data:dias.map(d=>{const x=SEG.find(s=>s.red===r&&s.d===d);return x?x.n:null;})}))},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
-    plugins:{legend:{position:'bottom',labels:{boxWidth:10}}},
-    scales:{x:{grid:{display:false},ticks:{maxTicksLimit:12}},y0:{position:'left',ticks:{callback:v=>fmt(v)}},y1:{position:'right',display:reds.length>1,grid:{display:false},ticks:{callback:v=>fmt(v)}}}}});
+  kill('seg0'); kill('seg1');
+  $('seg-box').innerHTML = reds.map((r,i) => `<div class="seg-one">${reds.length>1?`<div class="chart-cap"><b>${r}</b></div>`:''}<div class="chart-wrap${reds.length>1?' sm':''}"><canvas id="chart-seg-${i}" data-label="Seguidores por día, ${r}"></canvas></div></div>`).join('');
+  A.accesibles();
+  reds.forEach((r,i) => { const c = COL[r==='TikTok'?'TikTok_o':r];
+    charts['seg'+i] = new Chart($('chart-seg-'+i),{type:'line',data:{labels:dias.map(fCorta),datasets:[{label:r,borderColor:c,backgroundColor:c,borderWidth:2,pointRadius:0,tension:.25,
+      data:dias.map(d=>{const x=SEG.find(s=>s.red===r&&s.d===d);return x?x.n:null;})}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
+      plugins:{legend:{display:false}},scales:{x:{grid:{display:false},ticks:{maxTicksLimit:12}},y:{ticks:{callback:v=>fmt(v)}}}}}); });
   const sem = [...new Set(cur.map(p=>monday(p.d)))].sort(), tipos = ['Facebook','Facebook Reel','TikTok'].filter(t=>cur.some(p=>p.red===t));
   kill('int');
   charts.int = new Chart($('chart-int'),{type:'bar',data:{labels:sem.map(fCorta),datasets:tipos.map(t=>({label:TIPOS[t],backgroundColor:COL[t==='TikTok'?'TikTok_o':t],borderRadius:2,
@@ -633,7 +514,7 @@ function pintarOrgCards(cur){
     <div class="ad-txt">${esc((p.txt||'').slice(0,140))}${(p.txt||'').length>140?'…':''}</div>
     <div class="ad-nums"><div><div class="nm-label">Interacciones</div><div class="nm-value">${fmt(p.int)}</div></div>
     <div><div class="nm-label">Reproducciones</div><div class="nm-value">${cnt(p.rep)}</div></div>
-    <div><div class="nm-label">Impresiones</div><div class="nm-value">${cnt(p.impr)}</div></div></div></div></div>`).join('') : '<div class="kpi-sub" style="padding:16px">Sin publicaciones en este rango.</div>';
+    <div><div class="nm-label">Impresiones</div><div class="nm-value">${cnt(p.impr)}</div></div></div></div></div>`).join('') : '<div class="vacio">Sin publicaciones en este rango.</div>';
 }
 function pintarOrgOnly(){ pintarOrg(); }
 function pintarListado(){
